@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=""E:\ansh documents  iiitn\github profile.jpeg"" width="180"/>
+  <img src="profile.jpg" width="180">
 </p>
 
 
