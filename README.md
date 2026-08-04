@@ -34,8 +34,8 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow)
 
 ## Leetcode
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anshsurya2006&theme=github-dark)
 
+![LeetCode Stats](https://leetcard.jacoblin.cool/Anshsurya2006?theme=dark&font=Karma)
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
