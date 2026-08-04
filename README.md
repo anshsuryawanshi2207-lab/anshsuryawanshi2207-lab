@@ -69,7 +69,7 @@
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)][(YOUR_LINKEDIN_URL)](https://www.linkedin.com/in/ansh-suryawanshi-182201331?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)].(https://www.linkedin.com/in/ansh-suryawanshi-182201331?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge\&logo=leetcode)]https://leetcode.com/u/Anshsurya2006/
 
