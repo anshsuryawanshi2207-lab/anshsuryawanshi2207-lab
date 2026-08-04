@@ -1,12 +1,10 @@
 <p align="center">
-  <img src=""E:\ansh documents  iiitn\github profile.jpeg"" width="180" alt="Profile Picture"/>
+  <img src=""E:\ansh documents  iiitn\github profile.jpeg"" width="180"/>
 </p>
-
-<h1 align="center">Hi 👋 I'm Ansh Suryawanshi</h1>
-<h3 align="center">AI & ML Student | IIIT Nagpur</h3>
 
 
 # 👋 Hi, I'm Ansh Suryawanshi
+<h3 align="center">AI & ML Student | IIIT Nagpur</h3>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=1000\&color=00C4FF\&center=true\&vCenter=true\&width=800\&lines=AI+%26+ML+Student;Machine+Learning+Enthusiast;Deep+Learning+Learner;DSA+in+C%2B%2B;Open+Source+Learner)](https://git.io/typing-svg)
 
