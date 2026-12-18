@@ -88,4 +88,94 @@
 
 ## 🟢 GitHub Analytics
 
-<p align="center
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshsuryawanshi2207-lab&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=anshsuryawanshi2207-lab&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshsuryawanshi2207-lab&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📅 Contribution Activity
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anshsuryawanshi2207-lab&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🧩 LeetCode Journey
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Anshsurya2006?theme=dark&font=Fira+Code&ext=heatmap" width="85%" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/Anshsurya2006/">
+    <img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+*Tracking my DSA consistency, problem-solving progress and daily coding journey.*
+
+---
+
+## 🐦 My Journey on X
+
+<p align="center">
+  <a href="https://x.com/AnshSuryaw34266">
+    <img src="https://img.shields.io/badge/Follow%20%40AnshSuryaw34266-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+**Building in public. Sharing what I learn.**
+
+Topics I share and explore:
+
+- 🤖 Agentic AI & Generative AI
+- 🧠 Machine Learning & Deep Learning
+- 💻 DSA & Software Development
+- 🚀 Projects, Hackathons & Building in Public
+- 📚 Research papers and emerging AI technologies
+- 🌱 My journey of becoming an AI Engineer
+
+<p align="center">
+  <i>Every experiment, every failure and every small win is part of the journey.</i>
+</p>
+
+---
+
+## 🐍 Watch My Contributions Grow
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anshsuryawanshi2207-lab/anshsuryawanshi2207-lab/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/anshsuryawanshi2207-lab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Anshsurya2006/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://x.com/AnshSuryaw34266">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  💬 Always open to collaborating on exciting AI/ML projects.
+</p>
+
+<p align="center">
+  <b>⭐ Keep Learning. Keep Building. Keep Growing. 🚀</b>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anshsuryawanshi2207-lab&color=00F7FF&style=flat-square&label=PROFILE+VIEWS" />
+</p>
