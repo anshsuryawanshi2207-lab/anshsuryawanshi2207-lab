@@ -1,90 +1,91 @@
+# 👋 Hey, I'm Ansh Suryawanshi
 
+### `AI/ML Developer` · `Agentic AI Explorer` · `Building Things That Think`
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Intelligent+AI+Agents;Turning+Ideas+into+Real+Projects;Learning+%7C+Building+%7C+Improving" />
+</p>
 
-# 👋 Hi, I'm Ansh Suryawanshi
-<h3 align="center">AI & ML Student | IIIT Nagpur</h3>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&pause=1000\&color=00C4FF\&center=true\&vCenter=true\&width=800\&lines=AI+%26+ML+Student;Machine+Learning+Enthusiast;Deep+Learning+Learner;DSA+in+C%2B%2B;Open+Source+Learner)](https://git.io/typing-svg)
-
----
-
-## 🚀 About Me
-
-🎓 B.Tech in Computer Science (AI & ML) at **IIIT Nagpur**
-
-📚 Currently learning **Deep Learning**
-
-💻 Practicing **Data Structures & Algorithms (C++)**
-
-🤖 Interested in **Machine Learning, LLMs and Generative AI**
-
-🌱 Goal: Build impactful AI products and secure a top AI/ML internship.
+<p align="center">
+  <a href="https://github.com/anshsuryawanshi2207-lab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Anshsurya2006/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://x.com/AnshSuryaw34266">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🧑‍💻 About Me
 
-### Languages
+- 🎓 2nd Year CSE (AI & ML) student at **IIIT Nagpur**.
+- 🧠 Passionate about Machine Learning, Deep Learning & Generative AI.
+- 🤖 Currently exploring **Agentic AI, LangGraph & Multi-Agent Systems**.
+- 🔍 Interested in building intelligent systems that solve real-world problems.
+- ⚡ Believe in learning by building, experimenting and breaking things.
+- 🎯 Working towards becoming an AI Engineer.
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-
-### AI / ML
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow)
-
-## Leetcode
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Anshsurya2006?theme=dark&font=Karma)
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode)
+> "The best way to predict the future is to build it."
 
 ---
 
-## 📊 GitHub Stats
+## ⚙️ Tech Stack & Tools
 
-![](https://github-readme-stats.vercel.app/api?username=anshsuryawanshi2207-lab\&show_icons=true\&theme=tokyonight)
+**Languages**
 
-![](https://streak-stats.demolab.com?user=anshsuryawanshi2207-lab\&theme=tokyonight)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,sql" />
+</p>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=anshsuryawanshi2207-lab\&layout=compact\&theme=tokyonight)
+**AI / Machine Learning**
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
 
-## 🚀 Featured Projects
+**Generative AI & Agentic AI**
 
-* 🎯 Student Placement Prediction
-* 📊 Student Performance Analysis (EDA)
-* 🍷 Wine Quality Prediction
-* 🤖 Deep Learning Projects (Coming Soon)
-* 👁️ Computer Vision Projects (Coming Soon)
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6C63FF?style=flat-square" />
+</p>
 
----
+**Tools & Platforms**
 
-## 📈 Activity Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=anshsuryawanshi2207-lab\&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ansh-suryawanshi-182201331)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Anshsurya2006/)
-
-📧 Email: anshsuryawanshi2207@gmail.com
-
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,mysql" />
+</p>
 
 ---
 
-![](https://komarev.com/ghpvc/?username=anshsuryawanshi2207-lab\&style=for-the-badge)
+## 🚀 What I'm Working On
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+- Building AI-powered applications using LLMs.
+- Exploring stateful AI workflows with LangGraph.
+- Developing RAG-based applications and intelligent chatbots.
+- Experimenting with autonomous agents and multi-agent architectures.
+- Improving problem-solving skills through DSA.
+
+---
+
+## 🏆 Achievements & Highlights
+
+- 🥇 **Winner** – Startup Street, E-Summit, IIIT Nagpur.
+- 🎖️ **Finalist** – MetaCode, IIT Kharagpur.
+- 💡 **Participant** – Zomathon.
+
+---
+
+# 📈 Developer Activity Dashboard
+
+## 🟢 GitHub Analytics
+
+<p align="center
