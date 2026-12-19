@@ -1,106 +1,138 @@
 # 👋 Hey, I'm Ansh Suryawanshi
 
-### `AI/ML Developer` · `Agentic AI Explorer` · `Building Things That Think`
+### AI/ML Developer | Agentic AI Explorer | Future AI Engineer
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Intelligent+AI+Agents;Turning+Ideas+into+Real+Projects;Learning+%7C+Building+%7C+Improving" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Exploring+Agentic+AI+%26+Multi-Agent+Systems;Machine+Learning+%7C+Deep+Learning+%7C+GenAI;Turning+Ideas+Into+Real+Projects;Learn.+Build.+Break.+Improve." />
 </p>
 
 <p align="center">
   <a href="https://github.com/anshsuryawanshi2207-lab">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://leetcode.com/u/Anshsurya2006/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://x.com/AnshSuryaw34266">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+    <img src="https://img.shields.io/badge/Follow%20Me%20on%20X-000000?style=for-the-badge&logo=x" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anshsuryawanshi2207-lab&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 2nd Year CSE (AI & ML) student at **IIIT Nagpur**.
-- 🧠 Passionate about Machine Learning, Deep Learning & Generative AI.
-- 🤖 Currently exploring **Agentic AI, LangGraph & Multi-Agent Systems**.
-- 🔍 Interested in building intelligent systems that solve real-world problems.
-- ⚡ Believe in learning by building, experimenting and breaking things.
-- 🎯 Working towards becoming an AI Engineer.
+```python
+class AnshSuryawanshi:
+    def __init__(self):
+        self.name = "Ansh Suryawanshi"
+        self.education = "B.Tech CSE (AI & ML) | IIIT Nagpur"
+        self.role = "AI/ML Developer"
+        self.interests = [
+            "Machine Learning",
+            "Deep Learning",
+            "Generative AI",
+            "Agentic AI",
+            "Multi-Agent Systems"
+        ]
+        self.current_focus = [
+            "LangGraph",
+            "LLM Applications",
+            "AI Agents",
+            "DSA"
+        ]
 
-> "The best way to predict the future is to build it."
+    def motto(self):
+        return "Build things that make a difference."
+```
 
----
+- 🎓 Second-year CSE (AI & ML) student at **IIIT Nagpur**.
+- 🧠 Exploring the intersection of Machine Learning and Generative AI.
+- 🤖 Currently building with **LangChain, LangGraph and LLMs**.
+- 🔍 Interested in intelligent, autonomous and stateful AI systems.
+- 💻 Practising DSA and strengthening problem-solving skills.
+- 🚀 Aspiring to become an AI Engineer.
 
-## ⚙️ Tech Stack & Tools
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,sql" />
-</p>
-
-**AI / Machine Learning**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-</p>
-
-**Generative AI & Agentic AI**
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6C63FF?style=flat-square" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,mysql" />
-</p>
+> "Don't just use AI. Understand it, build it, and push its boundaries."
 
 ---
 
-## 🚀 What I'm Working On
+## ⚡ Tech Arsenal
 
-- Building AI-powered applications using LLMs.
-- Exploring stateful AI workflows with LangGraph.
-- Developing RAG-based applications and intelligent chatbots.
-- Experimenting with autonomous agents and multi-agent architectures.
-- Improving problem-solving skills through DSA.
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,sql&theme=dark" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+### Generative AI & Agentic AI
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,mysql&theme=dark" />
+</p>
 
 ---
 
-## 🏆 Achievements & Highlights
+## 🚀 What I'm Building & Exploring
 
-- 🥇 **Winner** – Startup Street, E-Summit, IIIT Nagpur.
-- 🎖️ **Finalist** – MetaCode, IIT Kharagpur.
-- 💡 **Participant** – Zomathon.
+| Area | Current Focus |
+|---|---|
+| 🤖 Agentic AI | LangGraph, autonomous agents, multi-agent workflows |
+| 🧠 Generative AI | LLMs, prompting, RAG applications |
+| 📚 Machine Learning | Model development and experimentation |
+| 💻 DSA | C++, problem-solving and algorithms |
+| ⚙️ Development | Streamlit, Python applications and APIs |
+
+**My philosophy:** Learn the fundamentals, build practical projects, and keep experimenting.
 
 ---
 
-# 📈 Developer Activity Dashboard
+## 🏆 Achievements & Milestones
 
-## 🟢 GitHub Analytics
+- 🥇 **Winner** — Startup Street, E-Summit, IIIT Nagpur.
+- 🎖️ **Finalist** — MetaCode, IIT Kharagpur.
+- 💡 **Participant** — Zomathon.
+
+---
+
+# 📊 Developer Dashboard
+
+### 🟢 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshsuryawanshi2207-lab&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anshsuryawanshi2207-lab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=anshsuryawanshi2207-lab&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshsuryawanshi2207-lab&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshsuryawanshi2207-lab&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
-### 📅 Contribution Activity
+### 📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anshsuryawanshi2207-lab&theme=tokyo-night&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anshsuryawanshi2207-lab&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
@@ -108,20 +140,20 @@
 ## 🧩 LeetCode Journey
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Anshsurya2006?theme=dark&font=Fira+Code&ext=heatmap" width="85%" />
+  <img src="https://leetcard.jacoblin.cool/Anshsurya2006?theme=dark&font=Fira+Code&ext=heatmap" width="90%" />
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/Anshsurya2006/">
-    <img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
-*Tracking my DSA consistency, problem-solving progress and daily coding journey.*
+*Consistency over intensity. Every problem is another step forward.*
 
 ---
 
-## 🐦 My Journey on X
+## 🐦 Building in Public — X
 
 <p align="center">
   <a href="https://x.com/AnshSuryaw34266">
@@ -129,27 +161,22 @@
   </a>
 </p>
 
-**Building in public. Sharing what I learn.**
+Sharing my journey through:
 
-Topics I share and explore:
+- 🤖 Agentic AI and Generative AI.
+- 🧠 ML/DL experiments and learnings.
+- 💻 DSA and software development.
+- 🚀 Hackathons and personal projects.
+- 📚 AI research, new technologies and discoveries.
 
-- 🤖 Agentic AI & Generative AI
-- 🧠 Machine Learning & Deep Learning
-- 💻 DSA & Software Development
-- 🚀 Projects, Hackathons & Building in Public
-- 📚 Research papers and emerging AI technologies
-- 🌱 My journey of becoming an AI Engineer
-
-<p align="center">
-  <i>Every experiment, every failure and every small win is part of the journey.</i>
-</p>
+*Learning in public. Building in public. Growing every day.*
 
 ---
 
 ## 🐍 Watch My Contributions Grow
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anshsuryawanshi2207-lab/anshsuryawanshi2207-lab/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/anshsuryawanshi2207-lab/anshsuryawanshi2207-lab/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 </p>
 
 ---
@@ -158,24 +185,18 @@ Topics I share and explore:
 
 <p align="center">
   <a href="https://github.com/anshsuryawanshi2207-lab">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://leetcode.com/u/Anshsurya2006/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://x.com/AnshSuryaw34266">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x" />
   </a>
 </p>
 
 <p align="center">
-  💬 Always open to collaborating on exciting AI/ML projects.
+  💬 Open to AI/ML collaborations, hackathons and exciting projects.
 </p>
 
-<p align="center">
-  <b>⭐ Keep Learning. Keep Building. Keep Growing. 🚀</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anshsuryawanshi2207-lab&color=00F7FF&style=flat-square&label=PROFILE+VIEWS" />
-</p>
+<h3 align="center">⚡ Keep Learning. Keep Building. Keep Growing. 🚀</h3>
